@@ -238,6 +238,13 @@ does not read object bodies, so it does not incur object-download data transfer
 charges, but listing requests are not free. Check current AWS S3 pricing and
 run against a small bucket first.
 
+## Supported platforms
+
+Python 3.11 or newer on Windows, macOS, and Linux. The tool is pure Python and
+uses boto3, so it has no OS-specific runtime requirements. This release was
+tested locally on Windows with Python 3.12; the CI workflow runs the same test
+suite on Ubuntu with Python 3.11.
+
 ## Limitations
 
 - Counts and bytes come from **listing scans**, not AWS billing, CloudWatch
